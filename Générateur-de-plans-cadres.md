@@ -1,3 +1,3 @@
-Cette application Web automatise la création uniforme de plans-cadres et de plans de cours. À la suite de rencontres visant à clarifier les besoins de cet outil, notre équipe composé de trois développeurs s'est attardé à une création de schémas de modélisation destinés à structurer l'application et de faciliter la compréhension de l’application.
+Cette application Web automatise la création uniforme de plans-cadres et de plans de cours. À la suite de rencontres visant la clarification des différents besoins de cet outil, notre équipe composé de trois développeurs s'est attardé à une création de schémas de modélisation destinés à structurer l'application et de faciliter la compréhension de l’application.
 
 Vous verrez dans ce document tous ce que vous aurez besoin pour son utilisation et pour ceux qui doivent l'intégrer au système les démarches à suivre.
